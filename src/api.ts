@@ -1,25 +1,17 @@
 
 import type { GitHubUser, Repo, EventItem } from './types';
 
-const BASE = 'https://api.github.com';
-
 async function request<T>(path: string): Promise<T> {
   try {
-    const res = await fetch(`${BASE}${path}`, {
-      headers: {
-        Accept: 'application/vnd.github+json',
-      },
-    });
+    const res = await fetch(`/api/github?path=${encodeURIComponent(path)}`);
 
     if (!res.ok) {
       if (res.status === 404) {
         throw new Error('GitHub username not found.');
       }
 
-      if (res.status === 403) {
-        throw new Error(
-          'GitHub API rate limit reached. Please try again later.'
-        );
+      if (res.status === 403 || res.status === 429) {
+        throw new Error('GitHub API rate limit reached. Please try again later.');
       }
 
       throw new Error(`GitHub API error (${res.status}).`);
@@ -38,9 +30,7 @@ async function request<T>(path: string): Promise<T> {
 }
 
 export const getUser = (name: string) =>
-  request<GitHubUser>(
-    `/users/${encodeURIComponent(name)}`
-  );
+  request<GitHubUser>(`/users/${encodeURIComponent(name)}`);
 
 export const getRepos = (name: string) =>
   request<Repo[]>(
@@ -52,7 +42,6 @@ export const getEvents = (name: string) =>
     `/users/${encodeURIComponent(name)}/events/public?per_page=30`
   );
 
-// Count repositories forked by the user
 export const getForkCount = async (name: string) => {
   const result = await request<{ total_count: number }>(
     `/search/repositories?q=user:${encodeURIComponent(name)}+fork:only&per_page=1`

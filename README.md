@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  ![React](https://img.shields.io/badge/React-2026-61DAFB?logo=react&logoColor=black)
-  ![TypeScript](https://img.shields.io/badge/TypeScript-Ready-3178C6?logo=typescript&logoColor=white)
-  ![Vite](https://img.shields.io/badge/Vite-Powered-646CFF?logo=vite&logoColor=white)
+  ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
+  ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+  ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
   ![License](https://img.shields.io/badge/License-MIT-green)
 </p>
 
@@ -27,18 +27,22 @@ Whether you're tracking your own progress or comparing your profile with another
 
 ## ✨ Features
 
-- **GitHub Profile Analytics** — Explore profile information, followers, following and public repositories.
-- **Repository Insights** — View repositories, stars, forks and programming languages.
-- **Developer Comparison** — Compare two GitHub developers across multiple metrics.
-- **Activity Tracking** — Explore recent public GitHub events.
-- **Contribution Visualization** — View contribution-style activity in a heatmap interface.
-- **Top Languages** — Understand the programming languages used across repositories.
-- **Responsive Dashboard** — Clean interface designed for different screen sizes.
-- **Live GitHub Data** — Fetch public profile and repository information through the GitHub API.
+- **GitHub Profile Analytics** — Explore profile information, followers, following, public repositories and account details.
+- **Repository Insights** — View repository names, descriptions, stars, forks and last updated information.
+- **Developer Comparison** — Compare two GitHub developers across multiple metrics and discover who leads in different categories.
+- **Activity Tracking** — Explore recent public GitHub events and repository activity.
+- **Contribution Visualization** — View contribution-style activity through a heatmap interface.
+- **Top Languages** — Understand programming language distribution across repositories.
+- **Star Analytics** — Get an overview of the stars earned across loaded repositories.
+- **Fork Analytics** — Explore repository fork statistics.
+- **Repository Explorer** — Browse and discover a developer's public projects.
+- **Quick Profile Search** — Search GitHub users directly by username.
+- **Responsive Dashboard** — Access DevTrack through desktop and mobile screens.
+- **Live GitHub Data** — Fetch public profile and repository information through the GitHub REST API.
 
 ## 🖥️ Live Demo
 
-🔗 **[Explore DevTrack](https://dev-track-ervu-git-main-aniket4567812-creators-projects.vercel.app/)**
+🔗 [**Explore DevTrack**](https://dev-track-ervu-git-main-aniket4567812-creators-projects.vercel.app/)
 
 ## 🛠️ Tech Stack
 
@@ -52,7 +56,11 @@ Whether you're tracking your own progress or comparing your profile with another
 | GitHub REST API | GitHub profile and repository data |
 | Vercel | Deployment |
 
+## 📸 Screenshots
 
+*Add screenshots of your dashboard here.*
+
+![DevTrack Dashboard](./screenshots/dashboard.png)
 
 ## ⚙️ Getting Started
 
@@ -110,10 +118,11 @@ DevTrack/
 ## 🔮 Future Improvements
 
 - Real GitHub contribution calendar integration.
-- More detailed repository analytics.
-- Advanced developer comparison metrics.
-- Improved activity insights.
-- Data visualization and performance improvements.
+- Advanced repository analytics and insights.
+- More detailed developer comparison metrics.
+- Improved activity visualizations.
+- Historical developer activity tracking.
+- Enhanced performance and user experience.
 
 ## 🤝 Contributing
 
